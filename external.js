@@ -41,31 +41,20 @@ function reset() {
 }
 
 // ---------- PAGE 2: INFRASTRUCTURE ----------
-function swap() {
-	var img = document.getElementById("img-swap");
-	img.setAttribute("src", "smart-grid.png");
-	img.setAttribute("alt", "Modernized climate-resilient smart grid");
-}
+const form = document.getElementById('newsletter-form');
 
-function resetGrid() {
-	var img = document.getElementById("img-swap");
-	img.setAttribute("src", "aging-grid.png");
-	img.setAttribute("alt", "Aging storm-vulnerable power grid");
-}
-
-function checkConnectivity() {
-	let speed = parseInt(prompt("Enter your current rural internet speed in Mbps", "25"));
-	let towns = parseInt(prompt("Enter number of unconnected villages in your county", "12"));
-	var box = document.getElementById("demo");
-	box.style.color = "#FFFFFF";
-
-	if ((speed < 30) && (towns > 5)) {
-		box.innerHTML = "Priority Target 9.c Grant Approved! Speed (" + speed + " Mbps) qualifies for Satellite Rural Broadband.";
-		box.style.backgroundColor = "#111827";
-	} else {
-		box.innerHTML = "Standard Grid Tier: " + speed + " Mbps across " + towns + " villages.";
-		box.style.backgroundColor = "#FF5600";
-	}
+if (form) {
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const emailInput = document.getElementById('email-input');
+    const feedback = document.getElementById('feedback-msg');
+    
+    feedback.textContent = `Thanks for subscribing, ${emailInput.value}!`;
+    feedback.style.color = '#4ADE80'; 
+    
+    emailInput.value = ''; 
+  });
 }
 
 // ---------- PAGE 3: INDUSTRY ----------
