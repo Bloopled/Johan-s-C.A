@@ -2,110 +2,152 @@
 <html lang="en">
 	<head>
 		<meta charset="UTF-8">
+		<meta name="Giacomo Acconciema">
 		<title>Infrastructure</title>
 		<link rel="stylesheet" href="style.css">
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title></title>
+		<!-- link to Bootstrap 5 CSS framework for the responsive navbar menu -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+		<!-- link to our external CSS file (styles.css) -->
+		<link href="styles.css" rel="stylesheet">
 	</head>
-		<body>
-			<section>
-					<header class="container">
-						<div class="stl">
-							<ul>
-								<li><a href=""><img src="1.png" width="100"></a></li>
-								<li><a href="">Industry</a></li>
-								<li><a href="">Innovation</a></li>
-							</ul>
-						</div>
-					</header>
-
-						<div class="main">
-							<div class="stl">
-								<h1>Resilient Systems & Connectivity</h1>
-							</div>
-						</div>
-
-						<div>
-							<div class="container2">
-								<div class="stl">
-									<div class="sut">
-										<h2>Sustainable and resilient infrastructure</h2>
-										<p>Modern physical and digital infrastructure is designed to withstand and recover from disruptions while advancing long-term goals. Planning, maintenance and upgrades must integrate resilience, supported by financing to adapt assets to economic and social conditions.</p>
-									</div>
-								</div>
-								<div class="sut2">
-									<img src="ecocity.png" alt="Eco city">
-								</div>
-							</div>
-						</div>
-			</section>
-			<div class="back">
-				<div class="page-wrapper">
-					<section>
-						<div class="mnp">
-							<div class="sut3">
-								<img src="DigitalCon.png" alt="Connectivity">
-							</div>
-
-							<div class="ngm sut">
-								<h2>Physical & Digital Integration (Intelligent Infrastructure)</h2>
-								<p>Just as roads, railways, and ports enabled the movement of goods during the industrial era, modern development increasingly relies on intelligent infrastructure a digital backbone that complements and upgrades traditional physical assets. Rather than keeping physical structures and digital networks separate, intelligent infrastructure embeds sensors, high-speed connectivity, data platforms, and AI-driven analytics directly into transport corridors, power grids, and water systems. By monitoring conditions and adapting in real time, these assets shift from passive conduits to active, cognitive ecosystems that optimize performance and reduce operational costs. A clear way to understand this integration is through the distinction between digital connectivity and intelligent action. Traditional digital infrastructure functions like a nervous system, transmitting signals and connecting people, factories, and public services. Intelligent infrastructure acts as the brain and reflex pathways: it interprets data flows, anticipates disruptions, and coordinates immediate responses across connected networks. When supported by shared standards and interoperability, this integrated architecture links smart cities, logistics hubs, and energy grids into a unified system capable of delivering reliable, inclusive services across both urban centers and underserved rural communities.</p>
-							</div>
-
-						</div>
-					</section>
-
-					<section>
-						<div class="mnp">
-							<div class="ngm sut">
-								<h2>Disaster Resistance & Rapid Recovery</h2>
-								<p>As cities expand and extreme weather or seismic hazards intensify, the built environment from homes and schools to transport and energy networks must be engineered to withstand shocks rather than collapse under pressure. With building failures accounting for up to 80% of earthquake casualties and natural hazards causing over $220 billion in global losses each year, enforcing science based building codes, hazard informed urban planning, and structural retrofitting is essential to protect lives and critical public services. True resilience also depends on shifting from reactive crisis management to proactive preparedness and rapid recovery. Expanding early warning systems, pre-arranged emergency financing, and rapid post-disaster damage assessments enables governments and communities to anticipate threats, minimize service disruptions, and restore vital infrastructure quickly after an event preventing long-term economic setbacks and safeguarding vulnerable populations.</p>
-							</div>
-
-							<div class="sut4">
-								<img src="disaster.png" alt="disaster">
-							</div>
-						</div>
-					</section>
-
-					<section>
-						<div class="mnp">
-							<div class="sut3">
-								<img src="proactive.png" alt="Proactivevsreactive">
-							</div>
-
-							<div class="ngm sut">
-								<h2>Proactive Planning, Maintenance & Upgrades</h2>
-								<p>Long-term infrastructure resilience depends not only on how assets are built, but on how consistently they are planned, maintained, and upgraded over their entire lifecycle. Neglecting routine maintenance accelerates deterioration and leaves transport, water, and energy networks highly vulnerable to extreme weather and multi-hazard disruptions. Investing in preventive maintenance and timely retrofitting is also highly cost-effective: poor maintenance can raise capital costs by 50% in the transport sector and 60% in water systems, whereas every dollar spent on proactive road maintenance saves roughly $1.50 in future reconstruction. Achieving lasting reliability requires shifting from reactive repairs to strategic asset management and continuous modernization. Integrating risk-informed planning, standardized maintenance frameworks, and nature-based solutions helps extend asset lifespans while reducing environmental impact. Equally important is strengthening human resilience by training engineers, operators, and local authorities to adapt to emerging challenges, ensuring that critical infrastructure stays safe, efficient, and ready for future demands.</p>
-							</div>
-						</div>	
-					</section>
-
-					<section>
-						<div class="mnp">
-							<div class="ngm sut">
-								<h2>Strategic Financing & Inclusive Adaptation</h2>
-								<p>Closing the global adaptation gap requires mobilizing sustained public and private capital to make infrastructure resilient to changing economic, social, and climate conditions. While global adaptation needs reach hundreds of billions of dollars annually, current financial flows remain far below what is required to upgrade vulnerable networks. Bridging this gap calls for innovative financing mechanisms such as public-private partnerships, green and resilience bonds, and blended finance that turn national adaptation priorities into bankable, long-term projects. At the same time, financing must be inclusive so that vulnerable regions and underserved communities are not left behind as climate risks intensify. Rather than withdrawing capital from high-risk areas, governments and inclusive financial institutions can deploy targeted investments, contingent credit lines, and lifeline infrastructure upgrades such as rural transport corridors and local water systems to protect livelihoods, reduce inequality, and ensure equitable access to modern connectivity.</p>
-							</div>
-
-							<div class="sut4">
-								<img src="finance.png" alt="finance">
-							</div>
-						</div>
-					</section>
+		
+	<body id="pageBody">
+		<!-- Bootstrap 5 responsive navigation bar with mobile hamburger button and dropdown -->
+		<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+			<div class="container">
+				<!-- brand logo and website title -->
+				<a class="navbar-brand d-flex align-items-center" href="index.html">
+					<img src="1.png" alt="Build 2030 Logo" class="nav-logo me-2">
+					<span>Build 2030 | SDG 9</span>
+				</a>
+				<!-- mobile menu toggle button -->
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#sdgNavbar" aria-controls="sdgNavbar" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<!-- navigation links to all 4 pages plus a dropdown menu for page sections -->
+				<div class="collapse navbar-collapse" id="sdgNavbar">
+					<ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+						<li class="nav-item">
+							<a class="nav-link" href="index.html">1. Home & Targets</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link active" href="infrastructure.html">2. Infrastructure</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="industry.html">3. Industry</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="innovation.html">4. Innovation</a>
+						</li>
+					</ul>
 				</div>
-			<!-- Newsletter -->
-  <footer class="newsletter-footer">
-  <h3>Subscribe to our Newsletter</h3>
-  <p>Get the latest updates on sustainable and intelligent infrastructure.</p>
-  
-  <form id="newsletter-form">
-    <input type="email" id="email-input" placeholder="Enter your email..." required>
-    <button type="submit">Subscribe</button>
-  </form>
-  
-  <p id="feedback-msg"></p>
-</footer>
+			</div>
+		</nav>
 
-<script src="external.js" defer></script>
-</body>
+		<!-- Intro block: text on the left and "Ecocity" image on the right -->
+		<div>
+			<div class="container2">
+				<div class="stl">
+					<div class="sut">
+						<h2>Sustainable and resilient infrastructure</h2>
+						<p>Modern physical and digital infrastructure is designed to withstand and recover from disruptions while advancing long-term goals. Planning, maintenance and upgrades must integrate resilience, supported by financing to adapt assets to economic and social conditions.</p>
+					</div>
+				</div>
+				<div class="sut2">
+					<img src="ecocity.png" alt="Eco city">
+				</div>
+			</div>
+		</div>
+		</section>
+
+		<!-- Main container for informational content sections -->
+		<div class="back">
+			<div class="page-wrapper">
+
+				<!-- Section 1: Physical & Digital Integration (Image on the left, text on the right) -->
+				<section>
+					<div class="mnp">
+						<div class="sut3">
+							<img src="DigitalCon.png" alt="Connectivity">
+						</div>
+
+						<div class="ngm sut">
+							<h2>Physical & Digital Integration (Intelligent Infrastructure)</h2>
+							<p>Just as roads, railways, and ports enabled the movement of goods during the industrial era, modern development increasingly relies on intelligent infrastructure a digital backbone that complements and upgrades traditional physical assets. Rather than keeping physical structures and digital networks separate, intelligent infrastructure embeds sensors, high-speed connectivity, data platforms, and AI-driven analytics directly into transport corridors, power grids, and water systems. By monitoring conditions and adapting in real time, these assets shift from passive conduits to active, cognitive ecosystems that optimize performance and reduce operational costs. A clear way to understand this integration is through the distinction between digital connectivity and intelligent action. Traditional digital infrastructure functions like a nervous system, transmitting signals and connecting people, factories, and public services. Intelligent infrastructure acts as the brain and reflex pathways: it interprets data flows, anticipates disruptions, and coordinates immediate responses across connected networks. When supported by shared standards and interoperability, this integrated architecture links smart cities, logistics hubs, and energy grids into a unified system capable of delivering reliable, inclusive services across both urban centers and underserved rural communities.</p>
+						</div>
+
+					</div>
+				</section>
+
+				<!-- Section 2: Disaster Resistance & Rapid Recovery (Text on the left, image on the right) -->
+				<section>
+					<div class="mnp">
+						<div class="ngm sut">
+							<h2>Disaster Resistance & Rapid Recovery</h2>
+							<p>As cities expand and extreme weather or seismic hazards intensify, the built environment from homes and schools to transport and energy networks must be engineered to withstand shocks rather than collapse under pressure. With building failures accounting for up to 80% of earthquake casualties and natural hazards causing over $220 billion in global losses each year, enforcing science based building codes, hazard informed urban planning, and structural retrofitting is essential to protect lives and critical public services. True resilience also depends on shifting from reactive crisis management to proactive preparedness and rapid recovery. Expanding early warning systems, pre-arranged emergency financing, and rapid post-disaster damage assessments enables governments and communities to anticipate threats, minimize service disruptions, and restore vital infrastructure quickly after an event preventing long-term economic setbacks and safeguarding vulnerable populations.</p>
+						</div>
+
+						<div class="sut4">
+							<img src="disaster.png" alt="disaster">
+						</div>
+					</div>
+				</section>
+
+				<!-- Section 3: Proactive Planning, Maintenance & Upgrades (Image on the left, text on the right) -->
+				<section>
+					<div class="mnp">
+						<div class="sut3">
+							<img src="proactive.png" alt="Proactivevsreactive">
+						</div>
+
+						<div class="ngm sut">
+							<h2>Proactive Planning, Maintenance & Upgrades</h2>
+							<p>Long-term infrastructure resilience depends not only on how assets are built, but on how consistently they are planned, maintained, and upgraded over their entire lifecycle. Neglecting routine maintenance accelerates deterioration and leaves transport, water, and energy networks highly vulnerable to extreme weather and multi-hazard disruptions. Investing in preventive maintenance and timely retrofitting is also highly cost-effective: poor maintenance can raise capital costs by 50% in the transport sector and 60% in water systems, whereas every dollar spent on proactive road maintenance saves roughly $1.50 in future reconstruction. Achieving lasting reliability requires shifting from reactive repairs to strategic asset management and continuous modernization. Integrating risk-informed planning, standardized maintenance frameworks, and nature-based solutions helps extend asset lifespans while reducing environmental impact. Equally important is strengthening human resilience by training engineers, operators, and local authorities to adapt to emerging challenges, ensuring that critical infrastructure stays safe, efficient, and ready for future demands.</p>
+						</div>
+					</div>	
+				</section>
+
+				<!-- Section 4: Strategic Financing & Inclusive Adaptation (Text on the left, image on the right) -->
+				<section>
+					<div class="mnp">
+						<div class="ngm sut">
+							<h2>Strategic Financing & Inclusive Adaptation</h2>
+							<p>Closing the global adaptation gap requires mobilizing sustained public and private capital to make infrastructure resilient to changing economic, social, and climate conditions. While global adaptation needs reach hundreds of billions of dollars annually, current financial flows remain far below what is required to upgrade vulnerable networks. Bridging this gap calls for innovative financing mechanisms such as public-private partnerships, green and resilience bonds, and blended finance that turn national adaptation priorities into bankable, long-term projects. At the same time, financing must be inclusive so that vulnerable regions and underserved communities are not left behind as climate risks intensify. Rather than withdrawing capital from high-risk areas, governments and inclusive financial institutions can deploy targeted investments, contingent credit lines, and lifeline infrastructure upgrades such as rural transport corridors and local water systems to protect livelihoods, reduce inequality, and ensure equitable access to modern connectivity.</p>
+						</div>
+
+						<div class="sut4">
+							<img src="finance.png" alt="finance">
+						</div>
+					</div>
+				</section>
+			</div>
+		</div>
+	
+	<!-- Footer with Newsletter subscription form -->
+  <footer class="newsletter-footer">
+	  <h3>Subscribe to our Newsletter</h3>
+	  <p>Get the latest updates on sustainable and intelligent infrastructure.</p>
+	  
+	  <!-- Email input form handled via JavaScript -->
+	  <form id="newsletter-form">
+	    <input type="email" id="email-input" placeholder="Enter your email..." required>
+	    <button type="submit">Subscribe</button>
+	  </form>
+	  
+	  <!-- Empty paragraph to display confirmation or error messages to the user -->
+	  <p id="feedback-msg"></p>
+	  <div class="footer"> <!-- Footer To Appear At The Bottom Of The Screen-->
+			<p>&#169;2026 Build 2030</p> <!-- &#169 references the Copyright Symbol -->
+		</div>
+	</footer>
+
+	<!-- Link to external JavaScript file (loaded with defer) -->
+	<script src="external.js" defer></script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
 
 </html>
+
